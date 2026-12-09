@@ -38,11 +38,38 @@ facts a home maker needs first: the blend is flammable, and it
 should be patch-tested before wear. Every public note is named,
 every step is measurable, and nothing pretends to be the original
 house formula.
+
+Revision critique (this pass): the equal 2/2/2 split is the weak
+point. It is tidy, but perfumery is not: patchouli, vetiver and
+opoponax are heavy, long-lived base materials, so a full third of
+the oil load in the base would bury the bright citrus opening that
+defines this scent family, while the volatile top notes need the
+extra share precisely because they evaporate first. The numbers
+are also ambiguous as written — "2 orange/mandarin/..." can be
+misread as 2ml of each note, quadrupling the top. Draft V2 weights
+the layers 2.5 / 2 / 1.5 (still 6ml oils in 24ml alcohol, still
+roughly 20 percent) and says "total" once, up front, so every
+figure after it reads as a layer total to be shared among its
+notes. Checking the character cost.
+
+V2 measured 281 characters — one over the 280 gate. The fix is
+not to shave a note: "total" can go, because 2.5 + 2 + 1.5 = 6
+already proves each figure is a layer total, and "macerate"
+becomes "age" without losing the instruction. That frees room for
+the other reproducibility gap in V1/V2: "perfumer's alcohol" alone
+does not say how strong it is, and a maker using 70 percent
+rubbing alcohol would get a cloudy, weak blend. V3 specifies
+95 percent. Within-layer shares stay equal by necessity — at 280
+characters, per-note weighting for fourteen notes is impossible,
+and equal shares within a layer is the honest, followable default
+a maker can then adjust by nose. V3 measured 274 characters,
+inside the 280 gate — final, still an inspired-by recreation from
+public notes, not the house formula.
 """
 
 import os
 
-LINE = "30ml inspired-by: mix 6ml oils (2 orange/mandarin/bergamot/orange blossom; 2 Turkish rose/jasmine/ylang-ylang/mimosa; 2 patchouli/white musk/vanilla/vetiver/tonka/opoponax) in 24ml perfumer's alcohol. Macerate dark 4 weeks, shake weekly, filter, bottle. Flammable—patch-test."
+LINE = "30ml inspired-by: 6ml oils (2.5 orange/mandarin/bergamot/orange blossom; 2 Turkish rose/jasmine/ylang-ylang/mimosa; 1.5 patchouli/white musk/vanilla/vetiver/tonka/opoponax) in 24ml 95% perfumer's alcohol; age dark 4 weeks, shake weekly, filter, bottle. Flammable—patch-test."
 
 
 def main() -> None:
